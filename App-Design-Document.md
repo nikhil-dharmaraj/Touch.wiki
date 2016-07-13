@@ -56,7 +56,6 @@ Apps that have similar look/feel to what I want for Touch are Yo and Facebook Me
   * ContactTableViewCell - controls cell that displays a contact
   * UpdateTableViewCell - controls cell that displays an update
   * MessageChoiceTableViewCell - controls cell that displays a message choice
-  * LoginViewController - controls logins/signups
 * View Controllers
   * FriendListViewController - controls friend list screen
   * PreferencesViewController - controls preferences screen
