@@ -66,6 +66,7 @@ Apps that have similar look/feel to what I want for Touch are Yo and Facebook Me
   * ErrorHandler - controls all error handling
   * LoginHelper - controls logins and signups
   * ParseHelper - controls all communication with the Parse server
+  * ContactsHelper - controls all communication with contacts library
   * AppDelegate - controls app lifecycle (whether to display login/signup screen or go into user's account)
 
 #### Data models
