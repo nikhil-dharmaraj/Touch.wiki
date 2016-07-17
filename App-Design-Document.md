@@ -89,8 +89,7 @@ Apps that have similar look/feel to what I want for Touch are Yo and Facebook Me
 * Enable displaying messages sent to logged in user feature - 1
 * Enable message choices feature - 2
 * Add functionality to preferences screen - 3
-
-Total days: 15 * 1.2 = 18 days
+* Normalize signup!
 
 #### Week 1
 _planing your app_
@@ -110,5 +109,6 @@ _finishing a usable build_
 #### Week 4
 * Enable message choices feature
 * Add functionality to preferences screen
+* Normalize signup
 
 [Back to top ^](#)
