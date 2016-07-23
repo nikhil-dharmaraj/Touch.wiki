@@ -42,24 +42,23 @@ Apps that have similar look/feel to what I want for Touch are Yo and Facebook Me
 
 #### Screens
 * Login/Signup screen
-* Friend list screen
 * Preferences screen
 * Updates screen
 * Send a message screen
 * Choose a message screen
 
 #### External services
-* I will need to use Parse to store messages and users. Alternatives I might need to check out: Firebase and Magnet.
+* I will need to use Parse to store messages and users.
 
 #### Views, View Controllers, and other Classes
 * Views
   * ContactTableViewCell - controls cell that displays a contact
-  * UpdateTableViewCell - controls cell that displays an update
-  * MessageChoiceTableViewCell - controls cell that displays a message choice
+  * InboxTableViewCell - controls cell that displays an update
+  * MessageChoiceCollectionViewCell - controls cell that displays a message choice
 * View Controllers
   * FriendListViewController - controls friend list screen
-  * PreferencesViewController - controls preferences screen
-  * UpdatesViewController - controls updates screen
+  * SettingsViewController - controls preferences screen
+  * InboxViewController - controls updates screen
   * SendMessageViewController - controls send message screen
   * ChooseMessageViewController - controls choose message screen
 * Other Classes
@@ -67,12 +66,15 @@ Apps that have similar look/feel to what I want for Touch are Yo and Facebook Me
   * LoginHelper - controls logins and signups
   * ParseHelper - controls all communication with the Parse server
   * ContactsHelper - controls all communication with contacts library
+  * MessagesHelper - opens up messages page
+  * NotificationsHelper - launches notifications
   * AppDelegate - controls app lifecycle (whether to display login/signup screen or go into user's account)
   * Contact - models CNContact class
 
 #### Data models
 * User
 * Message
+* Thank
 
 [Back to top ^](#)
 
@@ -88,8 +90,11 @@ Apps that have similar look/feel to what I want for Touch are Yo and Facebook Me
 * Enable sending messages feature - 2
 * Enable displaying messages sent to logged in user feature - 1
 * Enable message choices feature - 2
-* Add functionality to preferences screen - 3
-* Normalize signup!
+* Local notifications
+* Add thank feature - 2
+* Parse Push notifications - 4
+* Spin wheel - 2
+* Message design - 2
 
 #### Week 1
 _planing your app_
@@ -105,10 +110,15 @@ _finishing a usable build_
 #### Week 3
 * Enable sending messages feature
 * Enable displaying messages sent to logged in user feature
-
-#### Week 4
+* Local notifications
 * Enable message choices feature
 * Add functionality to preferences screen
-* Normalize signup
+* Parse Push
+
+#### Week 4
+* Thanks feature
+* Parse Push cont'd
+* Spin wheel
+* Message design
 
 [Back to top ^](#)
